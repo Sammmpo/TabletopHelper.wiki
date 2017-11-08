@@ -1,4 +1,4 @@
-Welcome to the TabletopHelper wiki!
+Welcome to the Tabletop Helper wiki!
 
 Tabletop helper app offers a selection of functionality for the board and role-playing crowd!
 
