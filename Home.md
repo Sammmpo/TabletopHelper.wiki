@@ -1,5 +1,9 @@
 Welcome to the Tabletop Helper wiki!
 
+![](http://personal.inet.fi/peli/junni/home.PNG)
+
+
+
 Tabletop helper app offers a selection of functionality for the board and role-playing crowd!
 
 At the moment the App contains 3 different sections:
