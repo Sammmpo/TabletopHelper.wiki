@@ -4,7 +4,7 @@ Tabletop helper app offers a selection of functionality for the board and role-p
 
 At the moment the App contains 3 different sections:
 
-1. Dice Roller -- Choose the amount and type of dice to be rolled and...well, roll them!
+1. [Dice Roller](https://github.com/Sammmpo/TabletopHelper/wiki/Dice-Roller) -- Choose the amount and type of dice to be rolled and...well, roll them!
 
 2. Initiative Dealer -- Insert the players names into the app and tap deal: randomized player order.
 
