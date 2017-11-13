@@ -8,4 +8,4 @@ At the moment the App contains 3 different sections:
 
 2. [Initiative Dealer](https://github.com/Sammmpo/TabletopHelper/wiki/Initiative-Dealer) -- Insert the players names into the app and tap deal: randomized player order.
 
-3. Timer -- Track time and set up alarms. Chess clock functionality.
+3. [Timer](https://github.com/Sammmpo/TabletopHelper/wiki/Timer) -- Track time and set up alarms. Chess clock functionality.
